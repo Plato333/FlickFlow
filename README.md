@@ -1,10 +1,6 @@
-# feedsystem_video_go
+# FlickFlow
 
-基于 Go + Vue 3 的短视频 Feed 系统，含账号、视频、点赞、评论、关注、Feed 流、私信、通知，支持 Redis 缓存、RabbitMQ 异步 Worker、分片上传、SSE 实时推送、Docker Compose 部署。
-
-## 更完整的视频 Feed 流系统项目
-
-[LeoninCS/GCFeed](https://github.com/LeoninCS/GCFeed) 是更为全面完整的视频 Feed 流系统项目，覆盖更丰富的业务能力与工程实践。
+一个集视频发布、个性化内容浏览、关注流、热榜及互动通知于一体的短视频平台。针对 Feed 流场景下的热点数据集中访问、深分页查询及消息一致性问题，基于 多级缓存 + 冷热数据分离 + 消息队列 优化系统读写流程。
 
 ## 功能
 
